@@ -47,12 +47,12 @@ Total: **16,821** lines of code across **116** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 2 | 1 | 0 | 0 | 4 |
-| last60d | 2026-09-30 | 2 | 6 | 1 | 0 | 0 | 15 |
-| 90d | 2026-08-31 | 3 | 22 | 1 | 6 | 3 | 32 |
-| last180d | 2026-06-02 | 8 | 42 | 1 | 6 | 3 | 58 |
-| 360d | 2025-12-04 | 14 | 91 | 1 | 10 | 3 | 109 |
-| last720d | 2024-12-09 | 58 | 236 | 1 | 47 | 4 | 310 |
+| 30d | 2026-10-31 | 0 | 2 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 1 | 6 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 3 | 22 | 1 | 6 | 3 | 0 |
+| last180d | 2026-06-03 | 8 | 42 | 1 | 6 | 3 | 0 |
+| 360d | 2025-12-05 | 14 | 91 | 1 | 10 | 3 | 0 |
+| last720d | 2024-12-10 | 58 | 236 | 1 | 47 | 4 | 310 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:47:31Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:35:50Z._
