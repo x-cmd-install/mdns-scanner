@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2802964,
       "digest": "sha256:4208b4d7a709584132e76161a7bdd8127d114dea8f2fd4d1a6ef6a6acebc8da7",
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2026-10-29T17:18:50Z",
       "updated_at": "2026-10-29T17:18:50Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:5ce1b241ead95e4a2827354d3c65e7affe57012a745e3366dae203aeb152075e",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-29T17:18:49Z",
       "updated_at": "2026-10-29T17:18:50Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-aarch64-apple-darwin.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:ad7626d2c3fa05623a797924b80bd49a608e43bb5d20246414bf3306cc089816",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-10-29T17:18:49Z",
       "updated_at": "2026-10-29T17:18:50Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-aarch64-pc-windows-msvc.zip.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:383a3204a2265be259913f87b4037bba10365beb0a3285ef1462501ac67a409c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-29T17:18:50Z",
       "updated_at": "2026-10-29T17:18:50Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:c01acd654f3c485b482816ad6f5df945d3b85b312261923acc2b9b94f6425098",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-29T17:18:50Z",
       "updated_at": "2026-10-29T17:18:51Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-arm-unknown-linux-musleabihf.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 117,
       "digest": "sha256:70c971088bc8d8deb3b3c7b0c20843e300c22167f4bf9c989a0cb659e3617e2b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-29T17:18:51Z",
       "updated_at": "2026-10-29T17:18:51Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-armv7-unknown-linux-musleabihf.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:c503e0b66e16df62653951c4705617d0874ca2e8896d01f436af0691dbb3572a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-29T17:18:51Z",
       "updated_at": "2026-10-29T17:18:51Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-i686-pc-windows-msvc.zip.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:42af1d3867bd199a019c3af78d1d22331aac5adbd8e4863ffd86116be89f5b2a",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-29T17:18:51Z",
       "updated_at": "2026-10-29T17:18:52Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-i686-unknown-linux-musl.tar.gz.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 23435,
       "digest": "sha256:aee39256b7053b39321e42c3d63b7c5f81fb86947a11babf64b5e420a6954389",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-10-29T17:18:51Z",
       "updated_at": "2026-10-29T17:18:52Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-installer.ps1"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 67374,
       "digest": "sha256:87b4994dc197a4deec8ee62641ed29353c4e517a220a1ac3dc6dd84df120d716",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-10-29T17:18:52Z",
       "updated_at": "2026-10-29T17:18:52Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-installer.sh"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:8769aca221298b821512f898dac7b74ca43d79cd5b4dcc94b272d9b6e45a3bce",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-29T17:18:52Z",
       "updated_at": "2026-10-29T17:18:52Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-powerpc64-unknown-linux-gnu.tar.gz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 116,
       "digest": "sha256:00abf5953a542cbe860682c70c74a1c947d86a4bc5753be148765d03bc967eb2",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-29T17:18:52Z",
       "updated_at": "2026-10-29T17:18:52Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-powerpc64le-unknown-linux-gnu.tar.gz.sha256"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:edaed9ffa141e499aca87bdbf193a516eb53b8f06a8ea3d77de36c2faa39116b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-29T17:18:53Z",
       "updated_at": "2026-10-29T17:18:53Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-riscv64gc-unknown-linux-musl.tar.gz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:7631a69a09774688444fbb82327e33810e35636470ad01a93f40ef8978f92311",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-29T17:18:53Z",
       "updated_at": "2026-10-29T17:18:53Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-s390x-unknown-linux-gnu.tar.gz.sha256"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 3211947,
       "digest": "sha256:3f22eebfeb793853821e5a8faada13ae73f9247198e9fd47912dd1d4a424a04d",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-10-29T17:18:53Z",
       "updated_at": "2026-10-29T17:18:54Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-x86_64-apple-darwin.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:c8a6244ca8ca5f327b635e360c4b6a2a42c97548a975cc05787b91612fd57125",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-29T17:18:53Z",
       "updated_at": "2026-10-29T17:18:53Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-x86_64-apple-darwin.tar.gz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:52f873d431d24b0d0612a36f01b0508a5702f543e52e2964f145a28d4b164afa",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-29T17:18:54Z",
       "updated_at": "2026-10-29T17:18:54Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-x86_64-pc-windows-msvc.zip.sha256"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 3546070,
       "digest": "sha256:cffb72ddfb2ea44c29a0c758b28b5456401d049beaabd32b4e14f55e791c1525",
-      "download_count": 83,
+      "download_count": 85,
       "created_at": "2026-10-29T17:18:54Z",
       "updated_at": "2026-10-29T17:18:54Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-x86_64-unknown-linux-musl.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:a633fde5005a7c71d7519f6eea95b846ff2edd0b8a1190eef77e4205895e370e",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-10-29T17:18:54Z",
       "updated_at": "2026-10-29T17:18:54Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/mdns-scanner-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:a81e3bc5c1ba15a2e4cce2557e65b392fd9bd321f51029b038b88f452d7a12d0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-29T17:18:54Z",
       "updated_at": "2026-10-29T17:18:54Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/sha256.sum"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:a81e3bc5c1ba15a2e4cce2557e65b392fd9bd321f51029b038b88f452d7a12d0",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-10-29T17:18:54Z",
       "updated_at": "2026-10-29T17:18:55Z",
       "browser_download_url": "https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz.sha256"
