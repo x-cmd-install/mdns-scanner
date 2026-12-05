@@ -37,7 +37,7 @@ Total: **16,821** lines of code across **116** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 81 · **Forks**: 4 · **Open issues**: 51 · **Contributors**: 1
+- **Stars**: 82 · **Forks**: 4 · **Open issues**: 51 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **16,821** lines of code across **116** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 2 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-05 | 1 | 6 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-05 | 3 | 22 | 1 | 6 | 3 | 32 |
-| last180d | 2026-06-07 | 8 | 42 | 1 | 6 | 3 | 58 |
-| 360d | 2025-12-09 | 13 | 87 | 1 | 9 | 3 | 104 |
-| last720d | 2024-12-14 | 58 | 236 | 1 | 47 | 4 | 310 |
+| 30d | 2026-11-05 | 0 | 2 | 1 | 0 | 0 | 4 |
+| last60d | 2026-10-06 | 1 | 6 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-06 | 3 | 22 | 1 | 6 | 3 | 32 |
+| last180d | 2026-06-08 | 8 | 42 | 1 | 6 | 3 | 58 |
+| 360d | 2025-12-10 | 13 | 87 | 1 | 9 | 3 | 104 |
+| last720d | 2024-12-15 | 58 | 236 | 1 | 47 | 4 | 310 |
 
 ## Release assets
 
@@ -94,6 +94,14 @@ Total: **16,821** lines of code across **116** files in the top 5 languages.
 | [source.tar.gz](https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz) | 6.0 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz.sha256) | 81 B | `other` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/mdns-scanner). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.0.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mdns-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +111,4 @@ Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:26:17Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:57:13Z._
