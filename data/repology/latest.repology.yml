@@ -47,6 +47,18 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_11
+  srcname: mdns-scanner
+  visiblename: mdns-scanner
+  version: 1.0.2
+  origversion: null
+  status: newest
+  summary: Scan a network and create a list of IPs and associated hostnames, including mDNS hostnames and other aliases
+  maintainers:
+    - cameo007@mintux.de
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_unstable
   srcname: mdns-scanner
   visiblename: mdns-scanner
