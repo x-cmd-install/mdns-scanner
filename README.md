@@ -14,15 +14,15 @@ x install mdns-scanner
 
 ## Code insight
 
-Total: **16,821** lines of code across **116** files in the top 5 languages.
+Total: **16,845** lines of code across **116** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,054 | 425 | 2,215 | 93 |
-| Toml | 580 | 113 | 87 | 19 |
+| Rust | 16,075 | 425 | 2,217 | 93 |
+| Toml | 583 | 113 | 87 | 19 |
 | Sh | 141 | 7 | 30 | 1 |
 | Bash | 46 | 1 | 14 | 1 |
-| Markdown | 0 | 571 | 300 | 2 |
+| Markdown | 0 | 579 | 300 | 2 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **16,821** lines of code across **116** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.2` (2026-10-29)
-- **Last commit**: 2026-11-14
+- **Last commit**: 2026-12-05
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 82 · **Forks**: 4 · **Open issues**: 51 · **Contributors**: 1
+- **Stars**: 82 · **Forks**: 3 · **Open issues**: 51 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 236 · **Open PRs**: 1 · **Closed issues**: 47 · **Open issues**: 4 · **Commits**: 310
+- **Releases**: 58 · **Merged PRs**: 239 · **Open PRs**: 0 · **Closed issues**: 47 · **Open issues**: 4 · **Commits**: 313
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 2 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-06 | 1 | 6 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-06 | 3 | 22 | 1 | 6 | 3 | 32 |
-| last180d | 2026-06-08 | 8 | 42 | 1 | 6 | 3 | 58 |
-| 360d | 2025-12-10 | 13 | 87 | 1 | 9 | 3 | 104 |
-| last720d | 2024-12-15 | 58 | 236 | 1 | 47 | 4 | 310 |
+| 30d | 2026-11-06 | 0 | 5 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 9 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 3 | 24 | 0 | 6 | 3 | 0 |
+| last180d | 2026-06-09 | 8 | 45 | 0 | 6 | 3 | 0 |
+| 360d | 2025-12-11 | 13 | 89 | 0 | 9 | 3 | 0 |
+| last720d | 2024-12-16 | 58 | 239 | 0 | 47 | 4 | 313 |
 
 ## Release assets
 
@@ -94,14 +94,6 @@ Total: **16,821** lines of code across **116** files in the top 5 languages.
 | [source.tar.gz](https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz) | 6.0 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/mdns-scanner). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.0.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mdns-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +103,4 @@ Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:57:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:43:23Z._
