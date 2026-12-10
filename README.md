@@ -47,12 +47,12 @@ Total: **16,845** lines of code across **116** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 4 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-10 | 1 | 8 | 0 | 0 | 0 | 11 |
-| 90d | 2026-09-10 | 3 | 24 | 0 | 6 | 3 | 32 |
-| last180d | 2026-06-12 | 8 | 45 | 0 | 6 | 3 | 60 |
-| 360d | 2025-12-14 | 13 | 87 | 0 | 9 | 3 | 103 |
-| last720d | 2024-12-19 | 58 | 239 | 0 | 47 | 4 | 313 |
+| 30d | 2026-11-10 | 0 | 4 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-11 | 1 | 8 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-11 | 3 | 24 | 0 | 6 | 3 | 32 |
+| last180d | 2026-06-13 | 8 | 44 | 0 | 6 | 3 | 60 |
+| 360d | 2025-12-15 | 13 | 86 | 0 | 9 | 3 | 103 |
+| last720d | 2024-12-20 | 58 | 239 | 0 | 47 | 4 | 313 |
 
 ## Release assets
 
@@ -94,14 +94,6 @@ Total: **16,845** lines of code across **116** files in the top 5 languages.
 | [source.tar.gz](https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz) | 6.0 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/CramBL/mdns-scanner/releases/download/v1.0.2/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/mdns-scanner). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.0.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mdns-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +103,4 @@ Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:40:01Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:40:14Z._
