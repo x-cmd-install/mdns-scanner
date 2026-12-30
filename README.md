@@ -14,15 +14,15 @@ x install mdns-scanner
 
 ## Code insight
 
-Total: **16,845** lines of code across **116** files in the top 5 languages.
+Total: **16,830** lines of code across **116** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,075 | 425 | 2,217 | 93 |
-| Toml | 583 | 113 | 87 | 19 |
+| Rust | 16,072 | 425 | 2,217 | 93 |
+| Toml | 571 | 113 | 88 | 19 |
 | Sh | 141 | 7 | 30 | 1 |
 | Bash | 46 | 1 | 14 | 1 |
-| Markdown | 0 | 579 | 300 | 2 |
+| Markdown | 0 | 588 | 303 | 2 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **16,845** lines of code across **116** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.2` (2026-10-29)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-29
 - **Assets in release**: 35
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **16,845** lines of code across **116** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 239 · **Open PRs**: 0 · **Closed issues**: 47 · **Open issues**: 4 · **Commits**: 313
+- **Releases**: 58 · **Merged PRs**: 241 · **Open PRs**: 0 · **Closed issues**: 47 · **Open issues**: 4 · **Commits**: 320
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 58 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 58 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for mdns-scanner lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:52Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:38:40Z._
